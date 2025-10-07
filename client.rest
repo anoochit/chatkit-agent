@@ -1,0 +1,6 @@
+POST http://localhost:3000/api/chatkit/session
+Content-Type: application/json
+
+{
+    "deviceId": "my-device-id"
+}
